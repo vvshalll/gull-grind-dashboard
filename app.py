@@ -1,0 +1,1 @@
+pd.read_csv(data/gull_grind_sales.csv) 
