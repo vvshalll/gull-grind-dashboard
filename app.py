@@ -193,7 +193,7 @@ def page_overview():
         "Customers per staff hour": st.column_config.NumberColumn(format="%.2f"),
         "Sales vs year earlier (%)": st.column_config.NumberColumn(format="%+.1f%%"),
     })
-    st.caption("Read across a row to see how one store is doing. Blank means there is no year-earlier data.")
+    st.caption("Read across a row to see how one store is doing. A dash or None means there is no year-earlier data to compare with.")
 
 
 # ---------------------------------------------------------------- trends ---
