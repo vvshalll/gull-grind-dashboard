@@ -67,4 +67,4 @@ Key choices:
 
 ## AI-use statement
 
-*(Edit this so it is true for you.)* I used **Claude (Sonnet 5.5, Claude desktop app)** as a coding assistant. It helped me plan the project, wrote first drafts of the code in `app.py`, `data_utils.py` and `forecast_model.py`, and drafted this README. I ran the app in GitHub Codespaces, reviewed and tested the code, and can explain how each part works.
+I used **Claude (Sonnet 5.5, Claude desktop app)** as a coding assistant. It helped me plan the project, wrote first drafts of the code in `app.py`, `data_utils.py` and `forecast_model.py`, and drafted this README. I ran the app in GitHub Codespaces, reviewed and tested the code, and can explain how each part works.
